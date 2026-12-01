@@ -1,0 +1,22 @@
+# =====================================================================
+# Database Configuration for Modern Expense Tracker
+# =====================================================================
+
+# Database Mode:
+#   "auto"   - Tries Cloud/Remote MySQL first. If unavailable, falls back to SQLite. (RECOMMENDED)
+#   "sqlite" - Uses embedded local SQLite database (data/expense_manager.db). Zero setup.
+#   "mysql"  - Enforces MySQL only.
+db.mode=auto
+
+# ---------------------------------------------------------------------
+# Optional Cloud or Local MySQL Settings
+# If you have a Cloud MySQL (e.g. Aiven, Railway) or Local MySQL, fill here:
+# ---------------------------------------------------------------------
+db.mysql.url=jdbc:mysql://localhost:3306/expense_tracker?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.mysql.user=root
+db.mysql.password=
+
+# ---------------------------------------------------------------------
+# SQLite Embedded Database Settings (Always ready offline fallback)
+# ---------------------------------------------------------------------
+db.sqlite.url=jdbc:sqlite:data/expense_manager.db
